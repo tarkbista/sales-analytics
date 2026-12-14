@@ -1,2 +1,3 @@
 SELECT *
-FROM sales;
+FROM sales
+WHERE country ='Germany';
