@@ -1,6 +1,8 @@
 SELECT 
     country,
-    SUM(revenue) AS total_revenue
+    SUM(revenue) AS total_revenue,
+    COUNT(*) AS sales_count,
+    AVG(revenue) AS average_revenue
 FROM sales
-WHERE country ='Germany'
-GROUP BY country;
+GROUP BY country
+ORDER BY total_revenue DESC;
