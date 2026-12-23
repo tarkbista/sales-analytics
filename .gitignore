@@ -1,0 +1,26 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+passwords.txt
+
+# Confidential datasets
+data/private/
+customer_data.csv
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs and database backups
+*.log
+*.bak
+
+# Operating system files
+Thumbs.db
+.DS_Store
